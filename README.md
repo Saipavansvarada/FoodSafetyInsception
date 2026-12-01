@@ -13,6 +13,8 @@ The assignment pages contain two different stack instructions: the Part C headin
 
 This is a React–Flask–SQLite hybrid, not a full MERN stack. Confirm with your faculty which of the conflicting stack instructions they will grade against before the final submission.
 
+-**Deployed link :** " https://foodsafetyinsception-frontend.onrender.com/ "
+
 ## Features implemented
 
 - Inspector ID DFA and regex: `INS` + exactly 2 uppercase letters + exactly 4 digits. Example: `INSAB1234`.
